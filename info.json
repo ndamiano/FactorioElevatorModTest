@@ -1,0 +1,9 @@
+{
+  "name": "elevator-test",
+  "version": "1.0.0",
+  "title": "Elevator Test",
+  "author": "YourName",
+  "factorio_version": "2.0",
+  "dependencies": ["base >= 2.0.0", "space-age >= 2.0.0"],
+  "description": "Creates a 100x100 concrete platform that can teleport entities to Vulcanus"
+}
